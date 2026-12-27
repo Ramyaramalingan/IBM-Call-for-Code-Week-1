@@ -1,2 +1,3 @@
-# IBM-Call-for-Code-Week-1
-Week 1 challenge preparation and baseline assessment
+## Week 1 Baseline Self-Assessment
+Score: 5/5
+Status: Completed
