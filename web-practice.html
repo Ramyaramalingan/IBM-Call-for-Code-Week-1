@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Web Development Practice</title>
+    <style>
+        body {
+            background-color: lightblue;
+        }
+        h1 {
+            color: navy;
+        }
+        p {
+            color: darkgreen;
+        }
+    </style>
+</head>
+<body>
+    <h1>Welcome to Web Development</h1>
+    <p>This is my first webpage.</p>
+
+    <button onclick="greet()">Click Me</button>
+    <p id="message"></p>
+
+    <script>
+        function greet() {
+            document.getElementById("message").innerHTML =
+                "Hello! You clicked the button.";
+        }
+    </script>
+</body>
+</html>
